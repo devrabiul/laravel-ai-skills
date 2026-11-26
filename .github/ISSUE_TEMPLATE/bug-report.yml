@@ -1,0 +1,46 @@
+name: Script bug
+description: A helper script crashes, produces wrong output, or has a false positive/negative
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Never paste real secrets, `.env` contents, or private code.** Reduce the problem to a minimal snippet with fake data."
+  - type: dropdown
+    id: script
+    attributes:
+      label: Script
+      options:
+        - laravel-diagnose.php
+        - log-summary.php
+        - perf-scan.php
+        - security-scan.php
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command run
+      placeholder: php skills/laravel-security-auditor/scripts/security-scan.php . --json
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result (redacted)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Minimal code snippet that reproduces it
+      render: php
+  - type: input
+    id: env
+    attributes:
+      label: PHP version, OS, Laravel version

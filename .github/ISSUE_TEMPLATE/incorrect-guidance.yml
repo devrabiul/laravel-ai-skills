@@ -1,0 +1,44 @@
+name: Incorrect or outdated guidance
+description: A skill or reference contains a wrong, outdated, or version-inaccurate claim
+labels: ["accuracy"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - laravel-debugging-expert
+        - laravel-performance-optimization
+        - laravel-security-auditor
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File and section
+      placeholder: skills/laravel-debugging-expert/references/queue-debugging.md, "retry_after vs --timeout"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What the skill says
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Laravel / PHP / package versions affected
+      placeholder: Laravel 12.x, PHP 8.3, Sanctum 4.x
+  - type: input
+    id: source
+    attributes:
+      label: Official documentation link
+    validations:
+      required: true

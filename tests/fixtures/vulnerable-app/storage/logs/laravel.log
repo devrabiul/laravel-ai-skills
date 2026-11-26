@@ -1,0 +1,16 @@
+[2026-11-20 10:00:01] production.ERROR: SQLSTATE[HY000] [2002] Connection refused (Connection: mysql, SQL: select * from `users` where `email` = 'jane@example.com' and `id` = 42 limit 1) {"userId":7,"exception":"[object] (Illuminate\\Database\\QueryException(code: 2002): SQLSTATE[HY000] [2002] Connection refused (Connection: mysql, SQL: select * from `users` where `email` = 'jane@example.com' limit 1) at /var/www/app/vendor/laravel/framework/src/Illuminate/Database/Connection.php:825)
+[stacktrace]
+#0 /var/www/app/vendor/laravel/framework/src/Illuminate/Database/Connection.php(779): Illuminate\\Database\\Connection->runQueryCallback()
+#1 /var/www/app/app/Http/Controllers/UserController.php(31): Illuminate\\Database\\Eloquent\\Builder->first()
+#2 {main}
+"}
+[2026-11-20 10:05:01] production.ERROR: SQLSTATE[HY000] [2002] Connection refused (Connection: mysql, SQL: select * from `users` where `email` = 'bob@example.com' and `id` = 43 limit 1) {"exception":"[object] (Illuminate\\Database\\QueryException(code: 2002): x at /var/www/app/vendor/x.php:1)
+[stacktrace]
+#1 /var/www/app/app/Http/Controllers/UserController.php(31): first()
+"}
+[2026-11-20 10:06:00] production.INFO: User logged in token=abc123secretvalue
+[2026-11-20 11:00:00] production.ERROR: Target class [App\Services\PdfService] does not exist. {"exception":"[object] (Illuminate\\Contracts\\Container\\BindingResolutionException(code: 0): Target class [App\\Services\\PdfService] does not exist. at /var/www/app/vendor/laravel/framework/src/Illuminate/Container/Container.php:946)
+[stacktrace]
+#0 /var/www/app/routes/web.php(12): app()
+"}
+[2026-11-20 11:01:00] production.CRITICAL: Request failed Authorization: Bearer 12|AbCdEfGhIjKlMnOp from 203.0.113.9 using redis://default:s3cr3t@cache:6379

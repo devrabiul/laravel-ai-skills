@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+vendor/
+*.log
+!tests/fixtures/**/storage/logs/*.log
+.env
+# Test fixtures intentionally contain fake .env files used to prove secrets are never printed
+!tests/fixtures/**/.env

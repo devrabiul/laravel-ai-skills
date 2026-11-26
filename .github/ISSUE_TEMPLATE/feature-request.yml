@@ -1,0 +1,32 @@
+name: Improvement or new coverage
+description: Suggest new guidance, a scanner rule, or a workflow improvement
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - laravel-debugging-expert
+        - laravel-performance-optimization
+        - laravel-security-auditor
+        - repository / tooling
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: What situation does the skill handle poorly today? Include an example prompt if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official documentation supporting the change

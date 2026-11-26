@@ -1,0 +1,6 @@
+{
+    "name": "fixture/clean-app",
+    "description": "Fixture following recommended patterns; used to measure scanner false positives.",
+    "require": { "php": "^8.3", "laravel/framework": "^13.0", "laravel/sanctum": "^4.0" },
+    "require-dev": { "barryvdh/laravel-debugbar": "^3.13" }
+}

@@ -1,0 +1,8 @@
+{
+    "content-hash": "fixture",
+    "packages": [
+        { "name": "laravel/framework", "version": "v13.4.0" },
+        { "name": "laravel/sanctum", "version": "v4.2.0" }
+    ],
+    "packages-dev": [ { "name": "barryvdh/laravel-debugbar", "version": "v3.16.0" } ]
+}
